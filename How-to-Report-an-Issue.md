@@ -8,7 +8,11 @@
 **When filing a new bug, please include**:
 
 -**Descriptive title** use keywords so others can find your bug (avoiding duplicates)
+
+
 -**Steps** to trigger the problem that are specific, and repeatable
+
+
 -**What happens** when you follow the steps, and  **what you expected** to happen instead.
       Include the exact text of any error messages if applicable (or upload screenshots).
 
