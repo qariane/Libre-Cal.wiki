@@ -1,4 +1,4 @@
- THis program is used to build and create the Libre Cal Application //
+ This program is used to build and create the Libre Cal Application //
 
 /* This class is intended to display the day, week, month (as default), 
 and year of the calendar and uses the methods get appointments and get holidays */
