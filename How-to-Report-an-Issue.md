@@ -5,7 +5,7 @@
 3.	File a new issue including the info listed below 
 4.	Thanks a ton for helping make our calendar a better app !
 
-**When filing a new bug, please include:**
+**When filing a new bug, please include**:
 
 -     **Descriptive Title** use keywords so others can find your bug (avoiding duplicates)
 -     **Steps** to trigger the problem that are specific, and repeatable
