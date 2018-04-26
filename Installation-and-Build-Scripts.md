@@ -1,11 +1,12 @@
 **Getting started**
 
-You will need to download the src folder in which you have theCAL.java on this github to get started!
+You will need to download the src folder in which you have TheCal.java on this github to get started!
 To use, you will need to cd path/to/the/src/folder and run the program
 If you are using your terminal for example once you cd to the path, you will type:
 
--javac theCal.java (to compile)
--java theCAL (to run the program)
+-javac TheCal.java (to compile)
+
+-java TheCal (to run the program)
 
 
 
