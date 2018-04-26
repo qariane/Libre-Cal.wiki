@@ -1,5 +1,10 @@
 **Building Instruction**:
 
+
+**Hardware requirements**
+This program can work on any Windows or Mac machine with average RAM and processing capabilities.
+
+**Software Requirements**
 Install Java 9
 
 On Windows and Linux, install the latest JRE 8 from Oracle.
