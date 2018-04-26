@@ -32,3 +32,6 @@ On macOS, it’s much easier to install via Homebrew or MacPorts.
 Ant 1.8 or later is required.
 Clone the source repository from Github.
 
+Maven 
+it must beinstalled and available on your PATH or IDE
+
