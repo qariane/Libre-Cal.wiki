@@ -33,5 +33,6 @@ Ant 1.8 or later is required.
 Clone the source repository from Github.
 
 Maven 
-it must beinstalled and available on your PATH or IDE
+
+It must be installed and available on your PATH or IDE
 
